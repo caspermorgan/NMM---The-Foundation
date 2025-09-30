@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en" data-color-scheme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NMM - The Foundation | Building Foundations for Truth & Change</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1 class="brand-title">NMM</h1>
+                <span class="brand-subtitle">The Foundation</span>
+            </div>
+            <div class="nav-tabs" id="navTabs">
+                <button class="nav-tab active" data-tab="spotlight">
+                    <span class="nav-icon">🎬</span>
+                    <span class="nav-label">Spotlight</span>
+                </button>
+                <button class="nav-tab" data-tab="community">
+                    <span class="nav-icon">💭</span>
+                    <span class="nav-label">Community</span>
+                </button>
+                <button class="nav-tab coming-soon" data-tab="spark">
+                    <span class="nav-icon">⚡</span>
+                    <span class="nav-label">Spark</span>
+                    <span class="coming-soon-badge">Soon</span>
+                </button>
+                <button class="nav-tab coming-soon" data-tab="foundation">
+                    <span class="nav-icon">🏛️</span>
+                    <span class="nav-label">Foundation</span>
+                    <span class="coming-soon-badge">Soon</span>
+                </button>
+                <button class="nav-tab" data-tab="profile">
+                    <span class="nav-icon">👤</span>
+                    <span class="nav-label">Profile</span>
+                </button>
+            </div>
+            <div class="nav-actions">
+                <button class="auth-btn" id="authBtn">Join the Movement</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Spotlight Section -->
+        <section id="spotlight" class="content-section active">
+            <!-- Hero Section -->
+            <div class="hero-section">
+                <div class="hero-content">
+                    <h1 class="hero-title">Building Foundations for Truth & Change</h1>
+                    <p class="hero-subtitle">Welcome to the world of Thinkers and Builders</p>
+                    <p class="hero-description">A premium digital community where truth seekers and change makers unite to build a better tomorrow.</p>
+                    <button class="cta-button" id="joinMovementBtn">
+                        <span>Join the Movement</span>
+                        <span class="cta-arrow">→</span>
+                    </button>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-card">
+                        <div class="hero-card-icon">🎬</div>
+                        <h3>Featured Content</h3>
+                        <p>Premium originals and curated discussions</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Video Section -->
+            <div class="featured-video-section">
+                <div class="video-container">
+                    <div class="video-player">
+                        <div class="video-thumbnail">
+                            <div class="video-play-btn">▶</div>
+                            <div class="video-overlay">
+                                <div class="video-info">
+                                    <h3 class="video-title">The Foundation of Truth</h3>
+                                    <p class="video-meta">18:45 • 2.3K views</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-details">
+                        <h2 class="video-title-main">The Foundation of Truth</h2>
+                        <p class="video-description">Understanding the power of authentic narrative in building a better tomorrow</p>
+                        
+                        <!-- AI Summary Section -->
+                        <div class="ai-summary">
+                            <h4>AI Summary</h4>
+                            <p>Key insights on building authentic narratives and fostering meaningful change through collective action...</p>
+                        </div>
+
+                        <!-- Beyond the Video Links -->
+                        <div class="beyond-video">
+                            <h4>Beyond the Video</h4>
+                            <div class="resource-links">
+                                <a href="#" class="resource-link">📚 Research Papers</a>
+                                <a href="#" class="resource-link">🔗 Related Articles</a>
+                                <a href="#" class="resource-link">📊 Supporting Data</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Discussion Section -->
+                <div class="discussion-section">
+                    <h3>Discussion</h3>
+                    <div class="comment-form" id="commentForm" style="display: none;">
+                        <textarea placeholder="Share your thoughts..." class="comment-input"></textarea>
+                        <button class="comment-submit">Post Comment</button>
+                    </div>
+                    <div class="comments-list">
+                        <div class="comment-item">
+                            <div class="comment-avatar">👨‍💼</div>
+                            <div class="comment-content">
+                                <div class="comment-header">
+                                    <span class="comment-author">Arjun Sharma</span>
+                                    <span class="comment-time">2 hours ago</span>
+                                </div>
+                                <p class="comment-text">This perspective on authentic storytelling is exactly what our society needs right now.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community Section -->
+        <section id="community" class="content-section">
+            <div class="community-header">
+                <h2>Community Vichaar</h2>
+                <p class="community-subtitle">Share your thoughts, poetry, and insights with fellow thinkers</p>
+                
+                <div class="community-actions">
+                    <button class="create-post-btn" id="createPostBtn">Create Post</button>
+                    <div class="sort-options">
+                        <button class="sort-btn active" data-sort="trending">Trending</button>
+                        <button class="sort-btn" data-sort="latest">Latest</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Post Creation Form -->
+            <div class="post-creation" id="postCreation" style="display: none;">
+                <div class="post-form">
+                    <div class="post-type-selector">
+                        <button class="post-type-btn active" data-type="thought">💭 Thought</button>
+                        <button class="post-type-btn" data-type="poetry">🎭 Poetry</button>
+                        <button class="post-type-btn" data-type="insight">💡 Insight</button>
+                    </div>
+                    <textarea class="post-content-input" placeholder="Share your thoughts with the community..."></textarea>
+                    <div class="post-actions">
+                        <button class="post-cancel" id="postCancel">Cancel</button>
+                        <button class="post-publish" id="postPublish">Publish</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Posts Feed -->
+            <div class="posts-feed" id="postsFeed">
+                <!-- Posts will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Spark Section (Coming Soon) -->
+        <section id="spark" class="content-section">
+            <div class="coming-soon-container">
+                <div class="coming-soon-icon">⚡</div>
+                <h2>Spark - Engagement Engine</h2>
+                <p class="coming-soon-description">Contest entries, community voting, and campaign hubs are coming soon to ignite your creativity.</p>
+                <div class="coming-soon-features">
+                    <div class="feature-item">📊 Contest Voting</div>
+                    <div class="feature-item">🏆 #TopicOfTheYear</div>
+                    <div class="feature-item">💡 Idea Incubator</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Foundation Section (Coming Soon) -->
+        <section id="foundation" class="content-section">
+            <div class="coming-soon-container">
+                <div class="coming-soon-icon">🏛️</div>
+                <h2>Foundation - Impact Hub</h2>
+                <p class="coming-soon-description">NMM Sahayata donations, NMM Nirmaan ventures, and ethical business initiatives coming soon.</p>
+                <div class="coming-soon-features">
+                    <div class="feature-item">💝 NMM Sahayata</div>
+                    <div class="feature-item">🚀 NMM Nirmaan</div>
+                    <div class="feature-item">🤝 NMM Enterprises</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profile Section -->
+        <section id="profile" class="content-section">
+            <div class="profile-container" id="profileContainer">
+                <div class="profile-login-prompt" id="profileLoginPrompt">
+                    <div class="login-prompt-content">
+                        <h2>Join the Community</h2>
+                        <p>Sign in to access your profile and connect with fellow thinkers</p>
+                        <button class="auth-btn" onclick="openAuthModal()">Sign In</button>
+                    </div>
+                </div>
+                
+                <div class="profile-content" id="profileContent" style="display: none;">
+                    <!-- Profile content will be populated when user is logged in -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Authentication Modal -->
+    <div class="modal hidden" id="authModal">
+        <div class="modal-overlay" onclick="closeAuthModal()"></div>
+        <div class="modal-content">
+            <div class="auth-container">
+                <button class="modal-close" onclick="closeAuthModal()">×</button>
+                <h2 class="auth-title">Join the Movement</h2>
+                <p class="auth-subtitle">Connect with truth seekers and change makers</p>
+                
+                <div class="auth-options">
+                    <button class="google-auth-btn" id="googleAuthBtn">
+                        <span class="google-icon">G</span>
+                        Continue with Google
+                    </button>
+                    
+                    <div class="auth-divider">
+                        <span>or</span>
+                    </div>
+                    
+                    <form class="auth-form" id="authForm">
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Email address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="password" class="form-control" placeholder="Password" required>
+                        </div>
+                        <button type="submit" class="auth-submit-btn">Sign In</button>
+                    </form>
+                    
+                    <div class="auth-switch">
+                        <span>New to NMM? <a href="#" class="auth-link">Create an account</a></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Animation -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-animation">
+            <div class="soch-loader">
+                <div class="soch-text">Soch</div>
+                <div class="loader-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
